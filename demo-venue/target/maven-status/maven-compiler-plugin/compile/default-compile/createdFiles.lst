@@ -1,0 +1,7 @@
+edu\course\venue\service\VenueService.class
+edu\course\venue\api\VenueOperations.class
+edu\course\venue\store\VenueStore.class
+edu\course\venue\VenueDemo.class
+edu\course\venue\notice\EmailNoticeSender.class
+edu\course\venue\api\NoticeSender.class
+edu\course\venue\notice\CampusNoticeSender.class
